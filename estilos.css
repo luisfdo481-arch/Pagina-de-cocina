@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}   
+header {
+    background-color: #ef9569;
+    display: flex;
+    flex-direction: column;
+}
+nav {
+    display: flex;
+    align-items: center;
+    position: relative
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    align-items: center;
+    left: 50%;
+    transform: translateX(50%);
+    
+}
+nav ul li:hover {
+    background-color: #500e0ef3;
+    border-radius: 100px;   
+}
+.titulo-banner {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-200%, 230%);
+    color: white;
+}   
+/* para poner un texto sobre una imagen */
+.subtitulo-banner {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-103%, 560%);
+    color: white;
+}
+nav ul li a {
+    align-items: center;
+    text-decoration: none;
+    color: white;
+}
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 10px ;
+    margin: 0;
+
+}  
+.banner {
+    width: 100%;
+    height: 598px;
+    filter: blur(2px);
+}
+.imagen2 {
+    display: flex;
+    float: right;
+    width: 300px;
+  height: 200px;
+}   
+.imagen3 {
+  width: 300px;
+  height: 200px;
+  border-radius: 100%;
+}
+.imagenes-destacadas{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    max-width: 100%;
+}
+.lista {
+    margin-left: 25px;
+    text-shadow: 2px 2px  #f09a60;
+    background: #eec0a1;
+    padding: 8%;
+    border-radius: 25px;
+    box-shadow: 10px 10px 10px gray;
+    border: 2px solid black;
+}
+
+
+.receta1 {
+    background: #f09a60;
+    border-radius: 25px;
+    border: 2px black solid;
+    margin-bottom: 1px;
+    color: black;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0);
+}
+
+footer {
+    
+    clear: both;
+    line-height: 40px;
+    text-align: center;
+    padding: 30px;
+}
+
+.redes {
+    background: #eec0a1;
+    padding: 20px;
+    font-family: fantasy;
+    align-items: center;
+}
+
+.boton-container {
+    text-align: center;
+}
